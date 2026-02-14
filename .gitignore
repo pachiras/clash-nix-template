@@ -1,0 +1,6 @@
+.direnv
+.vscode
+vhdl
+verilog
+systemverilog
+dist-newstyle
